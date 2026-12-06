@@ -373,9 +373,9 @@ st.markdown(
     <div class="ssi-kpi-sub">{share_of_clean:.1f}% of {len(sample):,} clean firms</div>
   </div>
   <div class="ssi-kpi">
-    <div class="ssi-kpi-value primary-red">{visible.management.mean():.2f} / 5</div>
+    <div class="ssi-kpi-value primary-red">{visible.management.mean():.2f} </div>
     <div class="ssi-kpi-label">Mean management score</div>
-    <div class="ssi-kpi-sub">SD = {visible.management.std():.2f} &middot; 1&ndash;5 WMS scale</div>
+    <div class="ssi-kpi-sub">SD = {visible.management.std():.2f} &middot; WMS scale: 1&ndash;5</div>
   </div>
   <div class="ssi-kpi">
     <div class="ssi-kpi-value">{visible.degree_m.mean():.2f}%</div>
